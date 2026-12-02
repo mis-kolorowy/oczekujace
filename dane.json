@@ -73975,24 +73975,6 @@
     "revid": 8740096
   },
   {
-    "title": "prowizorka",
-    "oldest": "2026-01-02T14:50:39Z",
-    "edits": 3,
-    "users": [
-      "Nutella lover",
-      "~2026-60701-62"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 26:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 26:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* angielski: (1.1) [[kluge]], [[botch]], [[stopgap]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* włoski: (1.1) [[improvvisazione]] {{ż}}, [[ripiego]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* włoski: (1.1) [[improvvisazione]] {{ż}}, [[ripiego]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 10,
-    "oldid": 7897362,
-    "revid": 8905724
-  },
-  {
     "title": "acknowledgement",
     "oldest": "2026-01-03T11:18:57Z",
     "edits": 2,
@@ -80129,25 +80111,6 @@
     "links": 2,
     "oldid": 8325245,
     "revid": 8755111
-  },
-  {
-    "title": "elektrotechnik",
-    "oldest": "2026-03-05T11:44:12Z",
-    "edits": 4,
-    "users": [
-      "Olafbot",
-      "~2026-14110-05"
-    ],
-    "diff": 27,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{podobne|Elektrotechnik}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{podobne|Elektrotechnik}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>__TOC__</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>== elektrotechnik ({{język polski}}) ==</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{wymowa}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{audio|LL-Q809 (pol)-Stuhrchacz-elektrotechnik.wav}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>''rzeczownik, rodzaj męskoosobowy''</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) [[specjalista]] [[z]] [[elektrotechnika|elektrotechniki]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{kolokacje}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{synonimy}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{antonimy}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{hiperonimy}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{hiponimy}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{holonimy}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{meronimy}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{pokrewne}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{rzecz}} [[elektrotechnika]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{frazeologia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{etymologia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* farerski: (1.1) [[elektrotøkningur]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* słowacki: (1.1) [[elektrotechnik]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><br /></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== elektrotechnik ({{język słowacki}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== elektrotechnik ({{język słowacki}}) ==</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{wymowa}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{wymowa}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski",
-      "słowacki"
-    ],
-    "links": 15,
-    "oldid": 6612449,
-    "revid": 8895823
   },
   {
     "title": "głupek",
@@ -107910,23 +107873,6 @@
     "revid": 8880838
   },
   {
-    "title": "behawiorysta",
-    "oldest": "2026-09-19T13:18:04Z",
-    "edits": 2,
-    "users": [
-      "~2026-50453-93"
-    ],
-    "diff": 4,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 46:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 46:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* angielski: (1.1) [[behaviorist]], [[behaviourist]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* angielski: (1.1) [[behaviorist]], [[behaviourist]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* czeski: (1.1) [[behaviorista]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* francuski: (1.1) [[béhavioriste]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* francuski: (1.1) [[béhavioriste]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* hiszpański: (1.1) [[conductista]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* hiszpański: (1.1) [[conductista]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* niemiecki: (1.1) [[Behaviorist]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* nowogrecki: (1.1) [[συμπεριφοριστής]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* nowogrecki: (1.1) [[συμπεριφοριστής]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* słowacki: (1.1) [[behaviorista]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* węgierski: (1.1) [[behaviorista]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 10,
-    "oldid": 7917204,
-    "revid": 8880995
-  },
-  {
     "title": "ufać",
     "oldest": "2026-09-19T14:21:57Z",
     "edits": 2,
@@ -117418,57 +117364,6 @@
     "links": 1,
     "oldid": 8473031,
     "revid": 8906877
-  },
-  {
-    "title": "przejściowo",
-    "oldest": "2026-11-15T16:13:23Z",
-    "edits": 2,
-    "users": [
-      "~2026-60701-62"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 24:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 24:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* czeski: (1.1) [[přechodně]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* jidysz: (1.1) [[צײַטווײַליק]] (cajtwajlik)</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* jidysz: (1.1) [[צײַטווײַליק]] (cajtwajlik)</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* słowacki: (1.1) [[prechodne]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 22,
-    "oldid": 8607593,
-    "revid": 8905727
-  },
-  {
-    "title": "prowizoryczność",
-    "oldest": "2026-11-15T16:15:07Z",
-    "edits": 2,
-    "users": [
-      "~2026-60701-62"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 44:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 44:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: Liczba mnoga w tabeli odmiany została podana za ''Słownikiem gramatycznym języka polskiego''&lt;ref&gt;{{SGJPonline|id=136391|hasło=prowizoryczność}}&lt;/ref&gt;. Inne słowniki (np.: ''Uniwersalny słownik języka polskiego''&lt;ref&gt;{{USJPonline}}&lt;/ref&gt;) odnotowują, że rzeczownik ten nie tworzy liczby mnogiej.</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: Liczba mnoga w tabeli odmiany została podana za ''Słownikiem gramatycznym języka polskiego''&lt;ref&gt;{{SGJPonline|id=136391|hasło=prowizoryczność}}&lt;/ref&gt;. Inne słowniki (np.: ''Uniwersalny słownik języka polskiego''&lt;ref&gt;{{USJPonline}}&lt;/ref&gt;) odnotowują, że rzeczownik ten nie tworzy liczby mnogiej.</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* czeski: (1.1) [[provizornost]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* słowacki: (1.1) [[provizórnosť]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* słoweński: (1.1) [[provizoričnost]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* słoweński: (1.1) [[provizoričnost]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 6,
-    "oldid": 8016679,
-    "revid": 8905733
-  },
-  {
-    "title": "prowizorycznie",
-    "oldest": "2026-11-15T16:24:45Z",
-    "edits": 2,
-    "users": [
-      "~2026-60701-62"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 22:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 22:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* czeski: (1.1) [[provizorně]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* słowacki: (1.1) [[provizórne]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 14,
-    "oldid": 8607573,
-    "revid": 8905732
   },
   {
     "title": "chatbot",
