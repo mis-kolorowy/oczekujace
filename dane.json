@@ -24827,27 +24827,6 @@
     "revid": 8899226
   },
   {
-    "title": "三",
-    "oldest": "2025-04-13T17:56:12Z",
-    "edits": 5,
-    "users": [
-      "Olafbot",
-      "Vorun"
-    ],
-    "diff": 4,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 47:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 47:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== {{ja|三}} ({{język japoński}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== {{ja|三}} ({{język japoński}}) ==</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{czytania}} {{on}} サン (san), ゾウ (zō); {{kun}} み (mi), み.つ (mi.tsu), みっ.つ (mit.su); {{nanori}} か (ka), さ (sa), さい (sai), さえ (sae), さぶ (sabu), ざ (za), ざえ (zae), ざぶ (zabu), そう (sō), ぞ (zo), ただ (tada), みつ (mitsu), みん (min), も (mo), や (ya)</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{czytania}} {{on}} サン (san), ゾウ (zō); {{kun}} み (mi), み.つ (mi.tsu), みっ.つ (mit.su); {{nanori}} か (ka), さ (sa), さい (sai), さえ (sae), さぶ (sabu), ざ (za), ざえ (zae), ざぶ (zabu), そう (sō), ぞ (zo), ただ (tada), みつ (mitsu), みん (min), も (mo), や (ya)</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>{{wymowa<del class=\"diffchange diffchange-inline\">}} {{audio|Ja-3-san.ogg</del>}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{wymowa}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{audio|Ja-3-san.ogg}} {{audio|LL-Q5287 (jpn)-Fukujinzuke-三.wav}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''liczebnik''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''liczebnik''</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 62:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 63:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{holonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{holonimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{meronimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{meronimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>{{złożenia}} {{furi|三角形|さんかくけい}}, {{furi|三日|みっか}}, {{furi|再三|さいさん}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{złożenia}} {{furi|三角形|さんかくけい}}, {{furi|三日|みっか}}, {{furi|再三|さいさん<ins class=\"diffchange diffchange-inline\">}}, {{furi|三十|さんじゅう}}, {{furi|三月|さんがつ}}, {{furi|三段論法|さんだんろんぽう}}, {{furi|三角|さんかく}}, {{furi|三角州|さんかくす}}, {{furi|三部作|さんぶさく</ins>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{pokrewne}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{pokrewne}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{frazeologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{frazeologia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 71:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 72:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== {{ko|三}} ({{język koreański}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== {{ko|三}} ({{język koreański}}) ==</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{transliteracja}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{transliteracja}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{transkrypcja}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{kreski}} 3</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{kreski}} 3</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{wymowa}} {{IPA3|sam}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{wymowa}} {{IPA3|sam}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "chiński standardowy",
-      "japoński",
-      "koreański",
-      "znak chiński"
-    ],
-    "links": 112,
-    "oldid": 8166278,
-    "revid": 8887767
-  },
-  {
     "title": "万",
     "oldest": "2025-04-13T17:57:34Z",
     "edits": 6,
@@ -46394,24 +46373,6 @@
     "links": 83,
     "oldid": 8644677,
     "revid": 8665582
-  },
-  {
-    "title": "bezczelny",
-    "oldest": "2025-09-29T15:09:45Z",
-    "edits": 2,
-    "users": [
-      "~2025-51600-1",
-      "~2026-29291-68"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 8:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 8:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.1-2) {{odmiana-przymiotnik-polski|bezczelniejszy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.1-2) {{odmiana-przymiotnik-polski|bezczelniejszy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) ''[[nie|Nie]] [[przypominać|przypominała]] [[sobie]], [[by]] [[kiedykolwiek]] [[rozmawiać|rozmawiała]] [[z]] [[ktoś|kimś]] [[tak]] [[nieokrzesany]]m [[i]] [[bezczelny]]m''&lt;ref&gt;{{źródło|tytuł=''Star Wars. Z pewnego punktu widzenia. 40 opowiadań na 40-lecie Imperium kontratakuje''|wydawnictwo=Wydawnictwo Olesiejuk|rok=2024|inni=Krzysztof Kietzman (tłum.)|isbn=978-83-8350-932-7}}&lt;/ref&gt;.</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.2) ''[[za|Za]] [[taki]]e [[bezczelny|bezczelne]] [[zachowanie]] [[zostać|zostaniesz]] [[ukarać|ukarany]].''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.2) ''[[za|Za]] [[taki]]e [[bezczelny|bezczelne]] [[zachowanie]] [[zostać|zostaniesz]] [[ukarać|ukarany]].''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 49:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 50:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* nowogrecki: (1.1) [[αυθάδης]], [[θρασύς]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* nowogrecki: (1.1) [[αυθάδης]], [[θρασύς]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rosyjski: (1.1) [[наглый]], [[нахальный]], [[бессовестный]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rosyjski: (1.1) [[наглый]], [[нахальный]], [[бессовестный]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>* słowacki: (1.1) {{pot}} [[drzý]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* słowacki: (1.1) {{pot}} [[drzý<ins class=\"diffchange diffchange-inline\">]], [[bezočivý</ins>]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* szwedzki: (1.1) [[oförskämd]], [[fräck]], [[näsvis]], [[uppnosig]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* szwedzki: (1.1) [[oförskämd]], [[fräck]], [[näsvis]], [[uppnosig]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* włoski: (1.1) [[impudente]], [[insolente]], [[sfacciato]], [[sfrontato]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* włoski: (1.1) [[impudente]], [[insolente]], [[sfacciato]], [[sfrontato]]</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 129,
-    "oldid": 8460746,
-    "revid": 8800370
   },
   {
     "title": "arcygłupi",
@@ -87828,23 +87789,6 @@
     "revid": 8790672
   },
   {
-    "title": "Jóal",
-    "oldest": "2026-04-30T13:36:23Z",
-    "edits": 1,
-    "users": [
-      "~2026-26338-52"
-    ],
-    "diff": 9,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 3:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 3:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj męski, nazwa własna''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj męski, nazwa własna''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) {{imię|farerski|m}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{imię|farerski|m}}<ins class=\"diffchange diffchange-inline\">&lt;ref&gt;{{sprotin|słownik=NAVN}}&lt;/ref&gt;</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{odmiana-rzeczownik-farerski</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Mianownik lp   = Jóal</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Biernik lp     = Jóal</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Celownik lp    = Jóali</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Dopełniacz lp  = Jóals</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 19:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 25:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>&lt;references /&gt;</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{importEnWikt|farerski|3}}</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "farerski"
-    ],
-    "links": 0,
-    "oldid": 7343472,
-    "revid": 8790673
-  },
-  {
     "title": "Kabylia",
     "oldest": "2026-04-30T15:03:56Z",
     "edits": 1,
@@ -87911,74 +87855,6 @@
     "links": 10,
     "oldid": 8311544,
     "revid": 8790709
-  },
-  {
-    "title": "maltiskur",
-    "oldest": "2026-04-30T17:05:51Z",
-    "edits": 1,
-    "users": [
-      "~2026-26338-52"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 10:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 10:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{kolokacje}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{kolokacje}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{synonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{synonimy}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) [[maltesiskur]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{antonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{antonimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{hiperonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{hiperonimy}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "farerski"
-    ],
-    "links": 5,
-    "oldid": 8765155,
-    "revid": 8790712
-  },
-  {
-    "title": "Jóan",
-    "oldest": "2026-05-01T08:02:56Z",
-    "edits": 1,
-    "users": [
-      "~2026-26415-26"
-    ],
-    "diff": 9,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 5:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 5:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj męski, nazwa własna''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj męski, nazwa własna''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) {{imię|farerski|m}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{imię|farerski|m}}<ins class=\"diffchange diffchange-inline\">&lt;ref&gt;{{sprotin|słownik=NAVN}}&lt;/ref&gt;</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{odmiana-rzeczownik-farerski</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Mianownik lp   = Jóan</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Biernik lp     = Jóan</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Celownik lp    = Jóani</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Dopełniacz lp  = Jóans</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 21:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 27:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>&lt;references /&gt;</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{importEnWikt|farerski|3}}</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "farerski"
-    ],
-    "links": 5,
-    "oldid": 7343473,
-    "revid": 8790946
-  },
-  {
-    "title": "Jóanes",
-    "oldest": "2026-05-01T08:03:48Z",
-    "edits": 1,
-    "users": [
-      "~2026-26415-26"
-    ],
-    "diff": 9,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 4:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 4:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj męski, nazwa własna''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj męski, nazwa własna''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) {{imię|farerski|m}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{imię|farerski|m}}<ins class=\"diffchange diffchange-inline\">&lt;ref&gt;{{sprotin|słownik=NAVN}}&lt;/ref&gt;</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{odmiana-rzeczownik-farerski</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Mianownik lp   = Jóanes</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Biernik lp     = Jóanes</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Celownik lp    = Jóanesi</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Dopełniacz lp  = {{potencjalnie|Jóanesar}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 20:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 26:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>&lt;references /&gt;</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{importEnWikt|farerski|3}}</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "farerski"
-    ],
-    "links": 2,
-    "oldid": 7343474,
-    "revid": 8790948
-  },
-  {
-    "title": "Jóanis",
-    "oldest": "2026-05-01T08:04:40Z",
-    "edits": 1,
-    "users": [
-      "~2026-26415-26"
-    ],
-    "diff": 9,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 4:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 4:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj męski, nazwa własna''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj męski, nazwa własna''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) {{imię|farerski|m}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{imię|farerski|m}}<ins class=\"diffchange diffchange-inline\">&lt;ref&gt;{{sprotin|słownik=NAVN}}&lt;/ref&gt;</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{odmiana-rzeczownik-farerski</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Mianownik lp   = Jóanis</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Biernik lp     = Jóanis</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Celownik lp    = Jóanisi</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Dopełniacz lp  = {{potencjalnie|Jóanisar}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 20:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 26:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>&lt;references /&gt;</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{importEnWikt|farerski|3}}</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "farerski"
-    ],
-    "links": 1,
-    "oldid": 7343475,
-    "revid": 8790949
   },
   {
     "title": "Jóel",
