@@ -29786,23 +29786,6 @@
     "revid": 8597927
   },
   {
-    "title": "młódka",
-    "oldest": "2025-06-30T09:04:52Z",
-    "edits": 2,
-    "users": [
-      "ImenaOphelia"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 4:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 4:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj żeński''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj żeński''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) {{pot}} {{przen}}[[młody|młoda]] [[kobieta]], [[dziewczyna]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{pot}} {{przen}}<ins class=\"diffchange diffchange-inline\"> </ins>[[młody|młoda]] [[kobieta]], [[dziewczyna]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.2) [[młody|młoda]] [[samica]] [[nie-|nie]][[posiadać|posiadająca]] [[potomstwo|potomstwa]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.2) [[młody|młoda]] [[samica]] [[nie-|nie]][[posiadać|posiadająca]] [[potomstwo|potomstwa]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.3) {{karc}} [[karta]] [[o]] [[niewielki]]ej [[wartość|wartości]]; [[marny|marna]] [[karta]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.3) {{karc}} [[karta]] [[o]] [[niewielki]]ej [[wartość|wartości]]; [[marny|marna]] [[karta]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1-<del class=\"diffchange diffchange-inline\">2</del>) {{odmiana-rzeczownik-polski</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1-<ins class=\"diffchange diffchange-inline\">3</ins>) {{odmiana-rzeczownik-polski</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>|Mianownik lp = młódka</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>|Mianownik lp = młódka</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>|Dopełniacz lp = młódki</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>|Dopełniacz lp = młódki</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 10,
-    "oldid": 8058960,
-    "revid": 8597995
-  },
-  {
     "title": "kwiatek do kożucha",
     "oldest": "2025-06-30T09:22:41Z",
     "edits": 2,
@@ -55252,23 +55235,6 @@
     "links": 119,
     "oldid": 8462318,
     "revid": 8674772
-  },
-  {
-    "title": "Barczewo",
-    "oldest": "2025-10-20T04:45:06Z",
-    "edits": 2,
-    "users": [
-      "Apisite"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 24:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 24:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* białoruski: (1.1) [[Барчэва]] {{n}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* ukraiński: (1.1) [[Барчево]] {{n}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 3,
-    "oldid": 8464403,
-    "revid": 8674781
   },
   {
     "title": "bladolicy",
@@ -102258,28 +102224,6 @@
     "revid": 8867763
   },
   {
-    "title": "Tarnopol",
-    "oldest": "2026-08-31T06:24:02Z",
-    "edits": 5,
-    "users": [
-      "Olafbot",
-      "Zan-mir",
-      "~2026-47366-39",
-      "~2026-47494-77",
-      "~2026-49394-81"
-    ],
-    "diff": 9,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>__TOC__</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>__TOC__</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== Tarnopol ({{język polski}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== Tarnopol ({{język polski}}) ==</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>[[Plik:Ternopil-panorama-z-Mazepy-2-12111101.jpg|thumb|Tarnopol (1.1)]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>[[Plik:Flag of Ternopil.png|thumb|[[flaga]] Tarnopola (1.1)]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>[[Plik:Flag of Ternopil.png|thumb|[[flaga]] Tarnopola (1.1)]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{wymowa}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{wymowa}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{audio|LL-Q809 (pol)-Poemat-Tarnopol.wav}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{audio|LL-Q809 (pol)-Poemat-Tarnopol.wav<ins class=\"diffchange diffchange-inline\">}} {{audio|Pl-Tarnopol.ogg</ins>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj męskorzeczowy, nazwa własna''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj męskorzeczowy, nazwa własna''</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 34:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 35:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{antonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{antonimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{hiperonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{hiperonimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) [[miasto]]</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.2) [[wieś]]</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{hiponimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{hiponimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{holonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{holonimy}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 44:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 43:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{frazeologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{frazeologia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{etymologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{etymologia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) {{etymn|pl|Tarnowski|-<del class=\"diffchange diffchange-inline\">pol</del>}}, od nazwiska założyciela [[:w:Jan Amor Tarnowski|Jana Amora Tarnowskiego]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{etymn|pl|Tarnowski|-<ins class=\"diffchange diffchange-inline\">polis</ins>}}, od nazwiska założyciela [[:w:Jan Amor Tarnowski|Jana Amora Tarnowskiego]]<ins class=\"diffchange diffchange-inline\">&lt;ref&gt;[https://www.osw.waw.pl/sites/default/files/prace_osw_43_net.pdf Olszański, Tadeusz A. (2013). \"Kresy Zachodnie. Miejsce Galicji Wschodniej i Wołynia w państwie ukraińskim\" (PDF). Prace OSW (in Polish). Centre for Eastern Studies. pp. 25–26]&lt;/ref&gt;</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* angielski: (1.1) [[Ternopil]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* angielski: (1.1) [[Ternopil]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* białoruski: (1.1) [[Цярнопаль]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* białoruski: (1.1) [[Цярнопаль]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* czeski: (1.1) [[Ternopil]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* hebrajski: (1.1) [[טרנופול]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* hebrajski: (1.1) [[טרנופול]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* jidysz: (1.1) [[טערנאָפּיל]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* jidysz: (1.1) [[טערנאָפּיל]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* łaciński: (1.1) [[Tarnopolis]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* łaciński: (1.1) [[Tarnopolis]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>* niemiecki: (1.1) [[Tarnopol]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* niemiecki: (1.1) [[Tarnopol]]<ins class=\"diffchange diffchange-inline\"> {{n}}</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rosyjski: (1.1) [[Тернополь]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rosyjski: (1.1) [[Тернополь]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* słowacki: (1.1) [[Ternopiľ]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* słoweński: (1.1) [[Ternopil]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* ukraiński: (1.1) [[Тернопіль]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* ukraiński: (1.1) [[Тернопіль]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* włoski: (1.1) [[Ternopil']]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* włoski: (1.1) [[Ternopil']]</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "niemiecki",
-      "polski"
-    ],
-    "links": 13,
-    "oldid": 8740861,
-    "revid": 8893970
-  },
-  {
     "title": "doradca",
     "oldest": "2026-08-31T12:15:57Z",
     "edits": 1,
@@ -115676,24 +115620,6 @@
     "links": 113,
     "oldid": 8817433,
     "revid": 8905861
-  },
-  {
-    "title": "poznawać",
-    "oldest": "2026-11-16T05:44:11Z",
-    "edits": 3,
-    "users": [
-      "Lustmue",
-      "Zan-mir"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 17:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 17:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.2) ''[[poznawać|Poznawali]], [[co|czym]] [[być|są]] [[jej]] [[humor]]y, [[spędzać|spędzając]] [[z]] [[ona|nią]] [[odrobina|odrobinę]] [[czas]]u [[każdy|każdego]] [[dzień|dnia]].''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.2) ''[[poznawać|Poznawali]], [[co|czym]] [[być|są]] [[jej]] [[humor]]y, [[spędzać|spędzając]] [[z]] [[ona|nią]] [[odrobina|odrobinę]] [[czas]]u [[każdy|każdego]] [[dzień|dnia]].''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.3) ''[[poznawać|Poznawałem]] [[gra|grę]] [[na]] [[akordeon]]ie, [[gdy]] [[mieć|miałem]] [[osiem]] [[rok|lat]].''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.3) ''[[poznawać|Poznawałem]] [[gra|grę]] [[na]] [[akordeon]]ie, [[gdy]] [[mieć|miałem]] [[osiem]] [[rok|lat]].''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.4) ''[[poznawać|Poznawał]] [[jej]] [[pragnienie|pragnienia]], [[bo]] [[uwidoczniać|uwidoczniały<del class=\"diffchange diffchange-inline\">]]</del> <del class=\"diffchange diffchange-inline\">[[</del>się]] [[one]] [[na]] [[jej]] [[obolały|obolałej]] [[twarz]]y.''</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.4) ''[[poznawać|Poznawał]] [[jej]] [[pragnienie|pragnienia]], [[bo]] [[uwidoczniać<ins class=\"diffchange diffchange-inline\"> się</ins>|uwidoczniały się]] [[one]] [[na]] [[jej]] [[obolały|obolałej]] [[twarz]]y.''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.5) ''[[poznawać|Poznawała]] [[go]] [[zawsze]] [[po]] [[tym]] [[jego]] [[charakterystyczny]]m [[stąpanie|stąpaniu]].''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.5) ''[[poznawać|Poznawała]] [[go]] [[zawsze]] [[po]] [[tym]] [[jego]] [[charakterystyczny]]m [[stąpanie|stąpaniu]].''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.6) ''[[morderca|Morderca]] [[poznawać|poznawał]] [[swoje]] [[ofiara|ofiary]] [[przypadkowo]].''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.6) ''[[morderca|Morderca]] [[poznawać|poznawał]] [[swoje]] [[ofiara|ofiary]] [[przypadkowo]].''</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 42:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 42:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* duński: (1.1) [[lære]], [[erfare]]; (1.3) [[lære]]; (1.5) [[genkende]]; (1.6) [[lære]] [[at]] [[kende]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* duński: (1.1) [[lære]], [[erfare]]; (1.3) [[lære]]; (1.5) [[genkende]]; (1.6) [[lære]] [[at]] [[kende]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* kaszubski: (1.1) [[pòznawac]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* kaszubski: (1.1) [[pòznawac]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* niemiecki: (1.3) [[erlernen]]; (1.5) [[erkennen]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rosyjski: (1.1) [[познавать]]; (1.2) [[познавать]]; (1.3) [[познавать]]; (1.4) [[познавать]]; (1.5) [[распознавать]]; (1.7) [[знакомить]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rosyjski: (1.1) [[познавать]]; (1.2) [[познавать]]; (1.3) [[познавать]]; (1.4) [[познавать]]; (1.5) [[распознавать]]; (1.7) [[знакомить]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* słowacki: (1.1) [[spoznávať]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* słowacki: (1.1) [[spoznávať]]</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 107,
-    "oldid": 8759770,
-    "revid": 8906245
   },
   {
     "title": "gryzetka",
