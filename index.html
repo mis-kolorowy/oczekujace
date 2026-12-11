@@ -279,7 +279,6 @@
 			font-family: monospace;
 			font-size: 12px;
 			table-layout: fixed;
-			word-wrap: break-word;
 			background-color: var(--diff-context-bg);
 		}
 
@@ -287,16 +286,38 @@
 			padding: 3px 6px;
 			border: none;
 			background-color: var(--diff-context-bg);
+			vertical-align: top;
+			overflow-wrap: break-word;
+			word-break: normal;
 		}
 
 		td.diff-addedline { background-color: var(--diff-added-bg) !important; }
 		td.diff-deletedline { background-color: var(--diff-deleted-bg) !important; }
 
-		td.diff-marker { text-align: right; font-weight: bold; width: 1.5em; user-select: none; }
+		td.diff-marker {
+			width: 24px;
+			min-width: 24px;
+			max-width: 24px;
+			text-align: center;
+			font-weight: bold;
+			user-select: none;
+			padding: 3px 2px;
+		}
+
+		td.diff-marker[data-marker]::before {
+			content: attr(data-marker);
+		}
+
 		.diffchange { font-weight: bold; border-radius: 2px; }
 		td.diff-addedline .diffchange { background-color: var(--diff-added-word); }
 		td.diff-deletedline .diffchange { background-color: var(--diff-deleted-word); }
 		.diff-lineno { font-weight: bold; background-color: var(--th-bg); padding: 4px; }
+
+		table.diff td.diff-lineno {
+			background-color: var(--th-bg);
+			font-weight: bold;
+			padding: 4px 8px;
+		}
 
 		table.diff del,
 		table.diff ins {
@@ -769,6 +790,12 @@
 							<div class="diff-flex-wrapper">
 								<div class="diff-container">
 									<table class="diff">
+										<colgroup>
+											<col style="width: 24px;">
+											<col>
+											<col style="width: 24px;">
+											<col>
+										</colgroup>
 										${item.diff_html}
 									</table>
 								</div>
