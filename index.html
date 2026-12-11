@@ -11,6 +11,7 @@
 			--panel-bg: #ffffff;
 			--border-color: #a2a9b1;
 			--title-color: #54595d;
+			--muted-color: #54595d;
 			--grid-bg: #fafafa;
 			--grid-border: #eaecf0;
 			--table-bg: #ffffff;
@@ -37,6 +38,7 @@
 			--panel-bg: #1e2329;
 			--border-color: #444d56;
 			--title-color: #9ea7b0;
+			--muted-color: #9ea7b0;
 			--grid-bg: #161b22;
 			--grid-border: #30363d;
 			--table-bg: #1e2329;
@@ -327,6 +329,20 @@
 
 		table.diff del { background-color: var(--diff-deleted-word); }
 		table.diff ins { background-color: var(--diff-added-word); }
+
+		.section-hint {
+			font-size: 12px;
+			color: var(--muted-color);
+			margin: 0;
+		}
+		
+		.user-controls-row {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			gap: 14px;
+			margin-top: 2px;
+		}
 	</style>
 <!-- <script data-goatcounter="..."
         async src="//gc.zgo.at/count.js"></script> -->
@@ -414,7 +430,18 @@
 
 			<div class="section-subheader">
 				<label class="group-title">Wybierz edytora</label>
-				<button type="button" class="btn-sm" id="toggleAllUsersBtn">Zaznacz/Odznacz wszystko</button>
+				<p class="section-hint">Liczba w nawiasie oznacza, przy ilu stronach pojawia się dany login (niekoniecznie jako jedyny).</p>
+				<div class="user-controls-row">
+					<button type="button" class="btn-sm" id="toggleAllUsersBtn">Zaznacz/Odznacz wszystko</button>
+					<div class="radio-group-inline">
+						<label class="radio-label">
+							<input type="radio" name="userSortOrder" value="alpha"> Sortuj loginy alfabetycznie
+						</label>
+						<label class="radio-label">
+							<input type="radio" name="userSortOrder" value="count_desc" checked> Sortuj malejąco według liczb
+						</label>
+					</div>
+				</div>
 			</div>
 			<div class="selection-grid" id="usersContainer"></div>
 		</div>
@@ -474,6 +501,7 @@
 				document.getElementById('totalCount').textContent = rawData.length;
 
 				populateLanguages();
+				computeUserCounts();
 				populateUsers();
 				attachEventListeners();
 				applyFilters();
@@ -536,10 +564,12 @@
 			container.innerHTML = html;
 		}
 
-		function populateUsers() {
-			const container = document.getElementById('usersContainer');
-			const userPageCounts = {};
-			let ipPageCount = 0;
+		let userPageCounts = {};
+		let ipPageCount = 0;
+
+		function computeUserCounts() {
+			userPageCounts = {};
+			ipPageCount = 0;
 
 			rawData.forEach(item => {
 				if (Array.isArray(item.users)) {
@@ -559,24 +589,43 @@
 					}
 				}
 			});
+		}
 
-			const sortedUsers = Object.keys(userPageCounts).sort((a,b) => a.localeCompare(b, 'pl'));
+		function populateUsers() {
+			const container = document.getElementById('usersContainer');
+			const currentlyChecked = new Set(
+				Array.from(document.querySelectorAll('input[name="userSelect"]:checked')).map(cb => cb.value)
+			);
+
+			const sortOrderEl = document.querySelector('input[name="userSortOrder"]:checked');
+			const sortOrder = sortOrderEl ? sortOrderEl.value : 'alpha';
+
+			const sortedUsers = Object.keys(userPageCounts).sort((a, b) => {
+				if (sortOrder === 'count_desc') {
+					const diff = (userPageCounts[b] || 0) - (userPageCounts[a] || 0);
+					if (diff !== 0) return diff;
+				}
+				return a.localeCompare(b, 'pl');
+			});
 
 			let html = '';
 
 			if (ipPageCount > 0) {
+				const ipCheckedAttr = currentlyChecked.has(IP_OR_TEMP_KEY) ? 'checked' : '';
 				html += `
 					<label class="checkbox-label" style="margin-bottom: 6px;">
-						<input type="checkbox" name="userSelect" value="${IP_OR_TEMP_KEY}">
+						<input type="checkbox" name="userSelect" value="${IP_OR_TEMP_KEY}" ${ipCheckedAttr}>
 						<strong>IP i konta tymczasowe (${ipPageCount})</strong>
 					</label>
 				`;
 			}
 
 			sortedUsers.forEach(u => {
+				const val = u.toLowerCase();
+				const checkedAttr = currentlyChecked.has(val) ? 'checked' : '';
 				html += `
 					<label class="checkbox-label">
-						<input type="checkbox" name="userSelect" value="${escapeHtml(u.toLowerCase())}">
+						<input type="checkbox" name="userSelect" value="${escapeHtml(val)}" ${checkedAttr}>
 						${escapeHtml(u)} (${userPageCounts[u]})
 					</label>
 				`;
@@ -598,6 +647,10 @@
 
 		function attachEventListeners() {
 			document.querySelector('.filter-panel').addEventListener('change', (e) => {
+				if (e.target.matches('input[name="userSortOrder"]')) {
+					populateUsers();
+					return;
+				}
 				if (e.target.matches('input[type="radio"], input[type="checkbox"]')) {
 					if (e.target.id === 'showDiffFilter') {
 						renderTable();
