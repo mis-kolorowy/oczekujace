@@ -15729,25 +15729,6 @@
     "revid": 8427300
   },
   {
-    "title": "လမျီု",
-    "oldest": "2024-07-31T14:23:52Z",
-    "edits": 4,
-    "users": [
-      "Olafbot",
-      "Peter Bowman",
-      "咽頭べさ"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{podobne|လူမ်း}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{podobne|လူမ်း}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>== <del class=\"diffchange diffchange-inline\">လမျီူ</del> ({{język mon}}) ==</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>== <ins class=\"diffchange diffchange-inline\">လမျီု</ins> ({{język mon}}) ==</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{transliteracja}} pəyɜ̀m</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{transliteracja}} pəyɜ̀m</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{wymowa}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{wymowa}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{audio|LL-Q13349 (mnw)-咽頭べさ-လမျီု.wav}} {{audio|LL-Q13349 (mnw)-咽頭べさ-လမျီု (speak).wav}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik''</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "mon"
-    ],
-    "links": 1,
-    "oldid": 7125231,
-    "revid": 8428450
-  },
-  {
     "title": "ponosić",
     "oldest": "2024-07-31T15:34:37Z",
     "edits": 3,
@@ -16873,23 +16854,6 @@
     "links": 24,
     "oldid": 7551822,
     "revid": 8456301
-  },
-  {
-    "title": "wstać lewą nogą",
-    "oldest": "2024-10-11T07:04:39Z",
-    "edits": 1,
-    "users": [
-      "Olafbot"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== [[wstać]] [[lewy|lewą]] [[noga|nogą]] ({{język polski}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== [[wstać]] [[lewy|lewą]] [[noga|nogą]] ({{język polski}}) ==</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{wymowa}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{wymowa}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{IPA3|<del class=\"diffchange diffchange-inline\">ˈfstaʨ̑</del> ˈlɛvɔ̃w̃ ˈnɔɡɔ̃w̃}}, {{AS3|fst'''a'''ć l'''e'''võũ̯ n'''o'''gõũ̯}}, {{objaśnienie wymowy|BDŹW|NAZAL|AS-Ą|WARSZ}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{IPA3|<ins class=\"diffchange diffchange-inline\">ˈfstat͡ɕ</ins> ˈlɛvɔ̃w̃ ˈnɔɡɔ̃w̃}}, {{AS3|fst'''a'''ć l'''e'''võũ̯ n'''o'''gõũ̯}}, {{objaśnienie wymowy|BDŹW|NAZAL|AS-Ą|WARSZ}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: {{audio|LL-Q809 (pol)-Olaf-wstać lewą nogą.wav}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: {{audio|LL-Q809 (pol)-Olaf-wstać lewą nogą.wav}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 17,
-    "oldid": 8409339,
-    "revid": 8470210
   },
   {
     "title": "forsking",
@@ -18082,23 +18046,6 @@
     "links": 3,
     "oldid": 7893302,
     "revid": 8608578
-  },
-  {
-    "title": "Töchter",
-    "oldest": "2024-12-13T20:55:28Z",
-    "edits": 1,
-    "users": [
-      "Olafbot"
-    ],
-    "diff": 3,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 3:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 3:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{wymowa}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{wymowa}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: {{IPA3|ˈtœçtɐ}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: {{IPA3|ˈtœçtɐ}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{audio|De-Töchter2.ogg}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{audio|De-Töchter2.ogg<ins class=\"diffchange diffchange-inline\">}} {{audio|De-Töchter.ogg}} {{audio|LL-Q188 (deu)-Natschoba-Töchter.wav</ins>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{audio|De-Töchter.ogg}}</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{audio|LL-Q188 (deu)-Natschoba-Töchter.wav}}</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''{{forma rzeczownika|de}}''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''{{forma rzeczownika|de}}''</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "niemiecki"
-    ],
-    "links": 2,
-    "oldid": 8506405,
-    "revid": 8506628
   },
   {
     "title": "chwalebny",
