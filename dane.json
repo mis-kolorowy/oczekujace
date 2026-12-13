@@ -16521,25 +16521,6 @@
     "revid": 8840781
   },
   {
-    "title": "karcz",
-    "oldest": "2024-09-25T09:15:40Z",
-    "edits": 4,
-    "users": [
-      "Olafbot",
-      "PBbot",
-      "Vlassover"
-    ],
-    "diff": 3,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== karcz ({{język polski}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== karcz ({{język polski}}) ==</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>[[Plik:Armadale Castle - tree stump.jpg|thumb|karcz (1.1)]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>[[Plik:Armadale Castle - tree stump.jpg|thumb|karcz (1.1)]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>{{wymowa}} {{IPA3|<del class=\"diffchange diffchange-inline\">karʧ̑</del>}}, {{AS3|karč}} {{audio|Pl-karcz.ogg}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{wymowa}} {{IPA3|<ins class=\"diffchange diffchange-inline\">kart͡ʃ</ins>}}, {{AS3|karč}} {{audio|Pl-karcz.ogg}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj męskorzeczowy''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj męskorzeczowy''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.1) [[pniak]] ([[część]] [[nadziemny|nadziemna]]), [[który]] [[pozostawać|pozostaje]] [[po]] [[ścięcie|ścięciu]] [[drzewo|drzewa]], [[wraz z]] [[korzeń|korzeniami]] ([[część|częścią]] [[podziemny|podziemną]])&lt;ref&gt;''Słownik encyklopedyczny leśnictwa, drzewnictwa, ochrony środowiska, łowiectwa oraz dziedzin pokrewnych'', Wydawnictwo SGGW, 1996.&lt;/ref&gt;</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.1) [[pniak]] ([[część]] [[nadziemny|nadziemna]]), [[który]] [[pozostawać|pozostaje]] [[po]] [[ścięcie|ścięciu]] [[drzewo|drzewa]], [[wraz z]] [[korzeń|korzeniami]] ([[część|częścią]] [[podziemny|podziemną]])&lt;ref&gt;''Słownik encyklopedyczny leśnictwa, drzewnictwa, ochrony środowiska, łowiectwa oraz dziedzin pokrewnych'', Wydawnictwo SGGW, 1996.&lt;/ref&gt;</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.2) {{daw}} {{reg-pl|Kresy}} [[krzak]]&lt;ref name=\"Lehr\"&gt;<del class=\"diffchange diffchange-inline\">Tadeusz Lehr, ''O mowie Polaków w Galicji wschodniej'', „Język Polski” nr 2–3/1914, s. </del>51<del class=\"diffchange diffchange-inline\">.</del>&lt;/ref&gt;</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.2) {{daw}} {{reg-pl|Kresy}} [[krzak]]&lt;ref name=\"Lehr\"&gt;<ins class=\"diffchange diffchange-inline\">{{Lehr1914|strony=</ins>51<ins class=\"diffchange diffchange-inline\">}}</ins>&lt;/ref&gt;</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 31:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 31:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.2) {{zobtłum|krzak}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.2) {{zobtłum|krzak}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>* rosyjski: (1.1) [[пень]] {{m}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* rosyjski: (1.1) [[пень]] {{m}}<ins class=\"diffchange diffchange-inline\">; (1.2) [[карч]] {{m}} ([[карча]] {{ż}})</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* ukraiński: (1.1) [[корч]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* ukraiński: (1.1) [[корч]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 9,
-    "oldid": 7281333,
-    "revid": 8782148
-  },
-  {
     "title": "denominacja",
     "oldest": "2024-09-27T18:18:30Z",
     "edits": 2,
@@ -21634,26 +21615,6 @@
     "links": 432,
     "oldid": 8482665,
     "revid": 8910882
-  },
-  {
-    "title": "błoto",
-    "oldest": "2025-02-21T11:53:27Z",
-    "edits": 4,
-    "users": [
-      "PBbot",
-      "Stanko6",
-      "Voltaigne",
-      "Wrobl"
-    ],
-    "diff": 5,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 27:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 27:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) ''[[ktoś|Ktoś]] [[nanieść|naniósł]] [[błoto|błota]] [[do]] [[mieszkanie|mieszkania]] [[i]] [[nie]] [[posprzątać|<del class=\"diffchange diffchange-inline\">nie </del>posprzątał]].''</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) ''[[ktoś|Ktoś]] [[nanieść|naniósł]] [[błoto|błota]] [[do]] [[mieszkanie|mieszkania]] [[i]] [[nie]] [[posprzątać|posprzątał]].''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{kolokacje}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{kolokacje}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 49:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 49:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: {{przym}} [[błotny]], [[błotnisty]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: {{przym}} [[błotny]], [[błotnisty]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{frazeologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{frazeologia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: [[mieszać z błotem]] / [[zmieszać z błotem]] • [[obrzucić błotem]] / [[obrzucać błotem]] • [[obrzucić się błotem]] • [[unurzać w błocie]] • [[wdeptać w błoto]] • [[wyrzucać pieniądze w błoto]] • [[koń bosy na lód, but dziurawy na błoto, tępa siekiera na drwa – niebezpieczni są]] • [[gdy na Szczepana błoto po kolana, na Zmartwychwstanie wytoczym sanie]] • [[gdy święta Agata po błocie brodzi, człek w Zmartwychwstanie po lodzie chodzi]] • [[na wiosnę ceber deszczu, łyżka błota; na jesieni łyżka deszczu, ceber błota]] • [[każde błoto ma swego diabła]] • [[kto w błoto wpadnie, ten suchy nie wstanie]] • [[kiedy na św. Barbarę błoto, będzie zima jak złoto]] • [[po św. Bartłomieju z łyżki deszczu ceber błota]] • [[gdy w Elżbietę pada, pluchę i błoto zapowiada]] • [[styczeń rok stary z nowym styka, czasem zimnem do kości przenika, czasem w błocie utyka]] • [[cnota tam za błoto, gdzie ma wagę złoto]] • [[kto w błoto idzie, ten się nim ukala]] • [[majowe błoto, więcej niż złoto]] • [[garncarz z błota narobi złota]] • [[po świętej Dorocie pójdziesz po błocie]] • [[po świętej Dorocie wioska cała w błocie]] • [[święta Dorota zapowiada śnieg i błota]] • [[pierwszy śnieżek w błoto pada, słabą zimę zapowiada]] • [[dobry koń to i po błocie pojedzie]] • [[zarzekała się żaba błota]] • [[na wozie świnie, pod wozem błoto]] • [[siej owies w błoto, urodzi się złoto]] • [[z wierzchu złoto, w środku błoto]] • [[nie uczerpnąć z błota czystej wody]] • [[byle było błoto, znajdą się i diabły]] • [[kto w błoto bije, temu kał do gęby pryszcze]] • [[styczeń rok stary z nowym styka, czasem zimnem do kości przenika, czasem w błocie utyka]] • [[z błota nie zrobisz złota]] • {{reg-pl|Kresy|[[spaskudzić równo z błotem]]}}&lt;ref&gt;<del class=\"diffchange diffchange-inline\">Tadeusz Lehr, ''O mowie Polaków w Galicji wschodniej'', „Język Polski” nr 2–3/1914, s. </del>51<del class=\"diffchange diffchange-inline\">.</del>&lt;/ref&gt;</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: [[mieszać z błotem]] / [[zmieszać z błotem]] • [[obrzucić błotem]] / [[obrzucać błotem]] • [[obrzucić się błotem]] • [[unurzać w błocie]] • [[wdeptać w błoto]] • [[wyrzucać pieniądze w błoto]] • [[koń bosy na lód, but dziurawy na błoto, tępa siekiera na drwa – niebezpieczni są]] • [[gdy na Szczepana błoto po kolana, na Zmartwychwstanie wytoczym sanie]] • [[gdy święta Agata po błocie brodzi, człek w Zmartwychwstanie po lodzie chodzi]] • [[na wiosnę ceber deszczu, łyżka błota; na jesieni łyżka deszczu, ceber błota]] • [[każde błoto ma swego diabła]] • [[kto w błoto wpadnie, ten suchy nie wstanie]] • [[kiedy na św. Barbarę błoto, będzie zima jak złoto]] • [[po św. Bartłomieju z łyżki deszczu ceber błota]] • [[gdy w Elżbietę pada, pluchę i błoto zapowiada]] • [[styczeń rok stary z nowym styka, czasem zimnem do kości przenika, czasem w błocie utyka]] • [[cnota tam za błoto, gdzie ma wagę złoto]] • [[kto w błoto idzie, ten się nim ukala]] • [[majowe błoto, więcej niż złoto]] • [[garncarz z błota narobi złota]] • [[po świętej Dorocie pójdziesz po błocie]] • [[po świętej Dorocie wioska cała w błocie]] • [[święta Dorota zapowiada śnieg i błota]] • [[pierwszy śnieżek w błoto pada, słabą zimę zapowiada]] • [[dobry koń to i po błocie pojedzie]] • [[zarzekała się żaba błota]] • [[na wozie świnie, pod wozem błoto]] • [[siej owies w błoto, urodzi się złoto]] • [[z wierzchu złoto, w środku błoto]] • [[nie uczerpnąć z błota czystej wody]] • [[byle było błoto, znajdą się i diabły]] • [[kto w błoto bije, temu kał do gęby pryszcze]] • [[styczeń rok stary z nowym styka, czasem zimnem do kości przenika, czasem w błocie utyka]] • [[z błota nie zrobisz złota]] • {{reg-pl|Kresy|[[spaskudzić równo z błotem]]}}&lt;ref&gt;<ins class=\"diffchange diffchange-inline\">{{Lehr1914|strony=</ins>51<ins class=\"diffchange diffchange-inline\">}}</ins>&lt;/ref&gt;</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{etymologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{etymologia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: ''od'' {{etym|prasł|*bolto}}&lt;ref name=\"Długosz\"&gt;{{Długosz2008|hasło=biały|strony=45}}&lt;/ref&gt;&lt;ref&gt;{{HJP|hasło=[http://hjp.znanje.hr/index.php?show=search_by_id&amp;id=d1xhXg%3D%3D blato]}}&lt;/ref&gt; → błoto (1.1-2), ''od prabałtosłowiańskiego słowa o znaczeniu'' [[biały]], ''od'' {{etym|praindoeur}} ''rdzenia'' bhēlo- ''lub'' bhōla- (''przez to spokrewnione etymologicznie z'' {{etymn|pl|biały}})&lt;ref name=\"Długosz\" /&gt;</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: ''od'' {{etym|prasł|*bolto}}&lt;ref name=\"Długosz\"&gt;{{Długosz2008|hasło=biały|strony=45}}&lt;/ref&gt;&lt;ref&gt;{{HJP|hasło=[http://hjp.znanje.hr/index.php?show=search_by_id&amp;id=d1xhXg%3D%3D blato]}}&lt;/ref&gt; → błoto (1.1-2), ''od prabałtosłowiańskiego słowa o znaczeniu'' [[biały]], ''od'' {{etym|praindoeur}} ''rdzenia'' bhēlo- ''lub'' bhōla- (''przez to spokrewnione etymologicznie z'' {{etymn|pl|biały}})&lt;ref name=\"Długosz\" /&gt;</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 66:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 66:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* białoruski: (1.1) [[гразь]] {{ż}}; (1.3) [[гразь]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* białoruski: (1.1) [[гразь]] {{ż}}; (1.3) [[гразь]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* chorwacki: (1.1) [[blato]] {{n}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* chorwacki: (1.1) [[blato]] {{n}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>* czeski: (1.1) [[marast]] {{m}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* czeski: (1.1)<ins class=\"diffchange diffchange-inline\"> [[bláto]] {{n}},</ins> [[marast]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* duński: (1.1) [[mudder]] {{n}}, [[dynd]] {{n}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* duński: (1.1) [[mudder]] {{n}}, [[dynd]] {{n}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* esperanto: (1.1) [[koto]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* esperanto: (1.1) [[koto]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 80:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 80:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* niemiecki: (1.1) [[Schlamm]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* niemiecki: (1.1) [[Schlamm]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* nowogrecki: (1.1) [[λάσπη]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* nowogrecki: (1.1) [[λάσπη]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* nowopruski: (1.1) [[pelki]] {{ż}}; (1.2) [[bāltan]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rosyjski: (1.1) [[грязь]] {{ż}}, [[слякоть]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rosyjski: (1.1) [[грязь]] {{ż}}, [[слякоть]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rumuński: (1.1) [[noroi]] {{n}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rumuński: (1.1) [[noroi]] {{n}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 88:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 89:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* turecki: (1.1) [[çamur]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* turecki: (1.1) [[çamur]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* ukraiński: (1.1) [[болото]] {{n}}, [[грязь]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* ukraiński: (1.1) [[болото]] {{n}}, [[грязь]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* węgierski: (1.1) [[sár]], [[iszap]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* wilamowski: (1.1) [[kūt]] {{m}}, [[kut]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* wilamowski: (1.1) [[kūt]] {{m}}, [[kut]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* włoski: (1.1) [[fango]] {{m}}, [[limo]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* włoski: (1.1) [[fango]] {{m}}, [[limo]] {{m}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 301,
-    "oldid": 8335033,
-    "revid": 8782141
   },
   {
     "title": "aquaeductus",
@@ -28727,23 +28688,6 @@
     "links": 257,
     "oldid": 8287008,
     "revid": 8708084
-  },
-  {
-    "title": "regiolekt",
-    "oldest": "2025-06-19T23:02:09Z",
-    "edits": 1,
-    "users": [
-      "Xvccx"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 6:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 6:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj męskorzeczowy''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj męskorzeczowy''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.1) {{jęz}} [[dialekt]] [[o]] [[zasięg]]u [[regionalny]]m; {{wikipedia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.1) {{jęz}} [[dialekt]] [[o]] [[zasięg]]u [[regionalny]]m; {{wikipedia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.2) {{jęz}} [[odmiana językowa]] [[być|będąca]] [[forma|formą]] [[przejściowy|przejściową]] [[między]] [[język standardowy|językiem standardowym]] [[a]] [[gwara|gwarą]]&lt;ref&gt;Bogusław Wyderka, O rozwoju polskich dialektów<del class=\"diffchange diffchange-inline\"> [w:] Katarzyna Sobolewska, Dialektolodzy na manowcach. O wpływie niemczyzny na gwary Warmii i Mazur</del>, „Poznańskie Studia Polonistyczne. Seria Językoznawcza”, 21<del class=\"diffchange diffchange-inline\"> </del>(2), 2014, s. <del class=\"diffchange diffchange-inline\">93–102</del>, DOI: 10.14746/pspsj.2014.21.2.<del class=\"diffchange diffchange-inline\">6</del>&lt;/ref&gt;; {{wikipedia}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.2) {{jęz}} [[odmiana językowa]] [[być|będąca]] [[forma|formą]] [[przejściowy|przejściową]] [[między]] [[język standardowy|językiem standardowym]] [[a]] [[gwara|gwarą]]&lt;ref&gt;Bogusław Wyderka, O rozwoju polskich dialektów, „Poznańskie Studia Polonistyczne. Seria Językoznawcza”, 21(2), 2014, s. <ins class=\"diffchange diffchange-inline\">103–113</ins>, DOI: 10.14746/pspsj.2014.21.2.<ins class=\"diffchange diffchange-inline\">7</ins>&lt;/ref&gt;; {{wikipedia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.3) {{jęz}} [[język regionalny]]&lt;ref&gt;Zofia Rudnik-Karwatowa, Słownik słów kluczowych językoznawstwa slawistycznego<del class=\"diffchange diffchange-inline\">, Hanna Karpińska (2)</del>, Warszawa: Slawistyczny Ośrodek Wydawniczy, 1999, s. 83, [[Specjalna:Książki/83-86619-48-1|ISBN 83-86619-48-1]]&lt;/ref&gt;; {{wikipedia}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.3) {{jęz}} [[język regionalny]]&lt;ref&gt;Zofia Rudnik-Karwatowa<ins class=\"diffchange diffchange-inline\">, Hanna Karpińska</ins>, Słownik słów kluczowych językoznawstwa slawistycznego, Warszawa: Slawistyczny Ośrodek Wydawniczy, 1999, s. 83, [[Specjalna:Książki/83-86619-48-1|ISBN 83-86619-48-1]]&lt;/ref&gt;; {{wikipedia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.1-3) {{odmiana-rzeczownik-polski</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.1-3) {{odmiana-rzeczownik-polski</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 9,
-    "oldid": 7875916,
-    "revid": 8592510
   },
   {
     "title": "spotykanka",
@@ -72295,25 +72239,6 @@
     "revid": 8701563
   },
   {
-    "title": "люди",
-    "oldest": "2025-12-17T11:20:20Z",
-    "edits": 3,
-    "users": [
-      "Ziv",
-      "Микола Івкі"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 24:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 24:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><br /></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><br /></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== люди ({{język ukraiński}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== люди ({{język ukraiński}}) ==</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>[[Plik:Day of <del class=\"diffchange diffchange-inline\">People’s</del> Unity <del class=\"diffchange diffchange-inline\">-</del> <del class=\"diffchange diffchange-inline\">072</del>.jpg|thumb|лю́ди (1.1)]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>[[Plik:<ins class=\"diffchange diffchange-inline\">Festival of </ins>Day of <ins class=\"diffchange diffchange-inline\">People's</ins> Unity <ins class=\"diffchange diffchange-inline\">on Red Square 2017</ins> <ins class=\"diffchange diffchange-inline\">08</ins>.jpg|thumb|лю́ди (1.1)]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{transliteracja}} {{translit|uk}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{transliteracja}} {{translit|uk}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{wymowa}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{wymowa}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 58:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 58:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{meronimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{meronimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{pokrewne}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{pokrewne}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{rzecz}} [[люд]] {{m}}, [[людоньки]] {{lm}}, [[людиська]] {{lm}}, [[людці]] {{lm}}, [[людина]] {{ż}}, [[людинка]] {{ż}}, [[людність]] {{ż}}, [[людяність]] {{ż}}, [[людство]] {{n}}, [[людськість]] {{ż}}, [[людська]] {{ż}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{rzecz}} [[люд]] {{m}}, [[людоньки]]<ins class=\"diffchange diffchange-inline\"> {{pieszcz}} {{lm}}, [[людочки]] {{pieszcz}}</ins> {{lm}}, [[людиська]] {{lm}}, [[людці]] {{lm}}, [[людина]] {{ż}}, [[людинка]] {{ż}}, [[людність]] {{ż}}, [[людяність]] {{ż}}, [[людство]] {{n}}, [[людськість]] {{ż}}, [[людська]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: {{przym}} [[людний]], [[людяний]], [[людовий]], [[людський]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: {{przym}} [[людний]], [[людяний]], [[людовий]], [[людський]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: {{przysł}} [[людно]], [[людяно]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: {{przysł}} [[людно]], [[людяно]]</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "rosyjski",
-      "ukraiński"
-    ],
-    "links": 25,
-    "oldid": 8235019,
-    "revid": 8902138
-  },
-  {
     "title": "jebać",
     "oldest": "2025-12-18T00:12:42Z",
     "edits": 2,
@@ -73077,23 +73002,6 @@
     "links": 10,
     "oldid": 8491468,
     "revid": 8706610
-  },
-  {
-    "title": "вучыць",
-    "oldest": "2025-12-28T18:55:44Z",
-    "edits": 1,
-    "users": [
-      "Антон 740"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 11:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 11:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (2.1) {{lp}} 1 вучуся, 2 вучышся, 3 вучыцца; {{lm}} 1 вучымся, 2 вучыцеся, 3 вучацца; вучыўся, вучылася, вучыліся; {{rozk}} вучыся!</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (2.1) {{lp}} 1 вучуся, 2 вучышся, 3 вучыцца; {{lm}} 1 вучымся, 2 вучыцеся, 3 вучацца; вучыўся, вучылася, вучыліся; {{rozk}} вучыся!</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (2.1) ''[[калісьці|<del class=\"diffchange diffchange-inline\">Калісцьі</del>]] [[я]] [[вучыцца|вучыўся]] [[балгарскі|балгарскай]] [[мова|мове]].'' → [[kiedyś|Kiedyś]] '''[[uczyć się|uczyłem się]]''' [[język]]a [[bułgarski]]ego.</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (2.1) ''[[калісьці|<ins class=\"diffchange diffchange-inline\">Калісьці</ins>]] [[я]] [[вучыцца|вучыўся]] [[балгарскі|балгарскай]] [[мова|мове]].'' → [[kiedyś|Kiedyś]] '''[[uczyć się|uczyłem się]]''' [[język]]a [[bułgarski]]ego.</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{kolokacje}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{kolokacje}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "białoruski"
-    ],
-    "links": 12,
-    "oldid": 8523799,
-    "revid": 8706945
   },
   {
     "title": "déontologie",
@@ -77609,23 +77517,6 @@
     "links": 2,
     "oldid": 8306226,
     "revid": 8738436
-  },
-  {
-    "title": "กงสุล",
-    "oldest": "2026-02-09T13:28:47Z",
-    "edits": 1,
-    "users": [
-      "Wakiwikiwuki"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 21:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 21:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{frazeologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{frazeologia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{etymologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{etymologia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{etym|franc|consul}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: z języków europejskich</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "tajski"
-    ],
-    "links": 1,
-    "oldid": 7054540,
-    "revid": 8738474
   },
   {
     "title": "Cupid",
@@ -113675,23 +113566,6 @@
     "revid": 8903114
   },
   {
-    "title": "zespół Guillaina-Barrégo",
-    "oldest": "2026-11-10T21:03:16Z",
-    "edits": 1,
-    "users": [
-      "Wiroid"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 3:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 3:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''fraza rzeczownikowa, rodzaj męskorzeczowy''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''fraza rzeczownikowa, rodzaj męskorzeczowy''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) {{med}} [[ostry]], [[zapalny]] [[stan]] [[chorobowy]] [[dotyczyć|dotyczący]] [[nerw]]ów [[o]] [[<del class=\"diffchange diffchange-inline\">nieznany</del>|<del class=\"diffchange diffchange-inline\">nieznanej</del>]] [[etiologia|etiologii]]; {{wikipedia}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) {{med}} [[ostry]], [[zapalny]] [[stan]] [[chorobowy]] [[dotyczyć|dotyczący]] [[nerw]]ów [[o]] [[<ins class=\"diffchange diffchange-inline\">nie]] [[do]] [[koniec</ins>|<ins class=\"diffchange diffchange-inline\">końca]] [[poznany|poznanej</ins>]] [[etiologia|etiologii]]; {{wikipedia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 5,
-    "oldid": 7201912,
-    "revid": 8904004
-  },
-  {
     "title": "Parkinsonova bolezen",
     "oldest": "2026-11-11T09:33:09Z",
     "edits": 1,
@@ -118598,22 +118472,5 @@
     "links": 40,
     "oldid": 8916220,
     "revid": 8916442
-  },
-  {
-    "title": "krasomówca",
-    "oldest": "2026-12-11T00:26:19Z",
-    "edits": 1,
-    "users": [
-      "Я есмь Вселенский Рядовой"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 44:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 44:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* białoruski: (1.1) [[красамоўца]] {{m}}, [[прамоўца]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* białoruski: (1.1) [[красамоўца]] {{m}}, [[прамоўца]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* niemiecki: (1.1) [[gewandt]]er [[Redner]] {{m}}, [[Redekünstler]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* niemiecki: (1.1) [[gewandt]]er [[Redner]] {{m}}, [[Redekünstler]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>* rosyjski: (1.1) [[краснослов]] {{m}}, [[оратор]] {{m}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* rosyjski: (1.1) [[краснослов]] {{m}}, [[<ins class=\"diffchange diffchange-inline\">оратор]] {{m}}, [[красноречивый </ins>оратор]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 13,
-    "oldid": 8466934,
-    "revid": 8916649
   }
 ]
