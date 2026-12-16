@@ -115667,35 +115667,6 @@
     "revid": 8915651
   },
   {
-    "title": "Adam",
-    "oldest": "2026-11-17T11:56:12Z",
-    "edits": 1,
-    "users": [
-      "Michu1000"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 66:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 66:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{meronimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{meronimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{pokrewne}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{pokrewne}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{rzecz}} [[Adamowa]] {{ż}}, [[Adamówna]] {{ż}}, [[Adamostwo]] {{<del class=\"diffchange diffchange-inline\">lm m</del>}}, [[Adamkowa]] {{ż}}, [[Adamkówna]] {{ż}}, [[adamita]] {{m}}, [[adamitka]] {{ż}}, [[adamian]] {{m}}, [[Adamów]] {{m}}, [[Adamowo]] {{n}}, [[Adamowizna]] {{ż}}, [[Adamówka]] {{ż}}, [[Adamierz]] {{m}}, [[adamin]] {{m}}, [[adamit]] {{m}}, [[Adamina]] {{ż}}, [[Adaminowo]] {{n}}, [[Adamica]] {{ż}}, [[Adameczek]] {{m}}, [[Adameczkowa]] {{ż}}, [[Adameczkówna]] {{ż}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{rzecz}} [[Adamowa]] {{ż}}, [[Adamówna]] {{ż}}, [[Adamostwo]] {{<ins class=\"diffchange diffchange-inline\">mos</ins>}}, [[Adamkowa]] {{ż}}, [[Adamkówna]] {{ż}}, [[adamita]] {{m}}, [[adamitka]] {{ż}}, [[adamian]] {{m}}, [[Adamów]] {{m}}, [[Adamowo]] {{n}}, [[Adamowizna]] {{ż}}, [[Adamówka]] {{ż}}, [[Adamierz]] {{m}}, [[adamin]] {{m}}, [[adamit]] {{m}}, [[Adamina]] {{ż}}, [[Adaminowo]] {{n}}, [[Adamica]] {{ż}}, [[Adameczek]] {{m}}, [[Adameczkowa]] {{ż}}, [[Adameczkówna]] {{ż<ins class=\"diffchange diffchange-inline\">}}, [[Adampol]] {{m</ins>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>:: {{zdrobn}} [[Adamek]] {{m}}, [[Adaś]] {{m}}, [[Adaśko]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>:: {{zdrobn}} [[Adamek]] {{m}}, [[Adaś]] {{m}}, [[Adaśko]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>:: {{fż}} [[Ada]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>:: {{fż}} [[Ada]] {{ż}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "angielski",
-      "czeski",
-      "farerski",
-      "francuski",
-      "kataloński",
-      "niemiecki",
-      "polski",
-      "rumuński",
-      "szwedzki",
-      "słowacki",
-      "turecki",
-      "wilamowski",
-      "łaciński"
-    ],
-    "links": 231,
-    "oldid": 8906146,
-    "revid": 8906186
-  },
-  {
     "title": "starzyk",
     "oldest": "2026-11-17T12:45:36Z",
     "edits": 2,
