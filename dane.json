@@ -73237,24 +73237,6 @@
     "revid": 8708375
   },
   {
-    "title": "pasterz",
-    "oldest": "2026-01-01T07:42:56Z",
-    "edits": 2,
-    "users": [
-      "OkuRin",
-      "~2026-5016"
-    ],
-    "diff": 3,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 66:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 66:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* białoruski: (1.1) [[пастух]] {{m}}, {{przest}} [[пастыр]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* białoruski: (1.1) [[пастух]] {{m}}, {{przest}} [[пастыр]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* bułgarski: (1.1) [[пастир]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* bułgarski: (1.1) [[пастир]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* czeski: (1.1) [[pasák]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* duński: (1.1) [[fårehyrde]] {{w}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* duński: (1.1) [[fårehyrde]] {{w}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* esperanto: (1.1) [[paŝtisto]], [[ŝafisto]]; (1.2) [[paŝtisto]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* esperanto: (1.1) [[paŝtisto]], [[ŝafisto]]; (1.2) [[paŝtisto]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 72:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 73:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* hebrajski: (1.1) [[רועה]] {{m}} (roé); (1.2) [[רועה]] {{m}} (roé)</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* hebrajski: (1.1) [[רועה]] {{m}} (roé); (1.2) [[רועה]] {{m}} (roé)</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* hiszpański: (1.1) [[pastor]] {{m}}; (1.2) [[pastor]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* hiszpański: (1.1) [[pastor]] {{m}}; (1.2) [[pastor]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>* interlingua: (1.1) [[pastor]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* interlingua: (1.1<ins class=\"diffchange diffchange-inline\">) [[pastor]]; (1.2</ins>) [[pastor]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* islandzki: (1.1) [[sauðamaður]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* islandzki: (1.1) [[sauðamaður]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* karaimski: (1.1) [[кютювчю]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* karaimski: (1.1) [[кютювчю]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 82:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 83:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rosyjski: (1.1) [[пастух]] {{m}}; (1.2) [[пастырь]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rosyjski: (1.1) [[пастух]] {{m}}; (1.2) [[пастырь]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rumuński: (1.1) [[cioban]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rumuński: (1.1) [[cioban]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* słowacki: (1.1) [[pasák]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* starogrecki: (1.1) [[ποιμήν]] {{m}}; (1.2) [[ποιμήν]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* starogrecki: (1.1) [[ποιμήν]] {{m}}; (1.2) [[ποιμήν]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* turecki: (1.1) [[çoban]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* turecki: (1.1) [[çoban]]</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 245,
-    "oldid": 8637782,
-    "revid": 8858714
-  },
-  {
     "title": "drivel",
     "oldest": "2026-01-01T09:37:42Z",
     "edits": 2,
@@ -102569,23 +102551,6 @@
     "links": 48,
     "oldid": 8600157,
     "revid": 8871947
-  },
-  {
-    "title": "Kübel",
-    "oldest": "2026-09-04T18:04:19Z",
-    "edits": 2,
-    "users": [
-      "~2026-43224-88"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 32:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 32:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{frazeologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{frazeologia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{etymologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{etymologia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: źródłosłów dla {{źródło dla|pol|kubeł}}, [[kibel#pl|kibel]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "niemiecki"
-    ],
-    "links": 3,
-    "oldid": 8359701,
-    "revid": 8871950
   },
   {
     "title": "mannitol",
