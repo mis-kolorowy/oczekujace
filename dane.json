@@ -66392,23 +66392,6 @@
     "revid": 8688220
   },
   {
-    "title": "epidemiologiczny",
-    "oldest": "2025-11-18T20:11:17Z",
-    "edits": 1,
-    "users": [
-      "OkuRin"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 8:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 8:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.1) {{odmiana-przymiotnik-polski|brak}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.1) {{odmiana-przymiotnik-polski|brak}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) ''[[epidemia|Epidemie]] [[grypa|grypy]] [[powodować|powodują]] [[znaczny|znaczne]] [[koszt]]y [[społeczny|społeczne]] [[i]] [[niekiedy]] [[mieć|mają]] [[zasięg]] [[kontynentalny]] [[lub]] [[światowy]], [[dlatego]] [[grypa]] [[wymagać|wymaga]] [[globalny|globalnej]] [[koordynacja|koordynacji]] [[epidemiologiczny|epidemiologicznej]]&lt;ref&gt;{{zWikiprojektu|hasło=Grypa|oldid=77520704}}&lt;/ref&gt;.''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.1) ''[[analiza|Analizy]] [[statystyczny|statystyczne]] [[być|są]] [[absolutnie]] [[niezbędny|niezbędną]] [[część|częścią]] [[zarówno]] [[epidemiologiczny]]ch, [[jak]] [[i]] [[biologiczny]]ch [[badanie|badań]].''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.1) ''[[analiza|Analizy]] [[statystyczny|statystyczne]] [[być|są]] [[absolutnie]] [[niezbędny|niezbędną]] [[część|częścią]] [[zarówno]] [[epidemiologiczny]]ch, [[jak]] [[i]] [[biologiczny]]ch [[badanie|badań]].''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 38,
-    "oldid": 8113648,
-    "revid": 8688221
-  },
-  {
     "title": "kontynentalny",
     "oldest": "2025-11-18T20:13:38Z",
     "edits": 1,
