@@ -2907,23 +2907,6 @@
     "revid": 8172153
   },
   {
-    "title": "Gotlandia",
-    "oldest": "2023-07-04T05:53:55Z",
-    "edits": 2,
-    "users": [
-      "89.66.135.93"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== Gotlandia ({{język polski}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== Gotlandia ({{język polski}}) ==</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>[[Plik:<del class=\"diffchange diffchange-inline\">SverigesLän2007Gotland</del>.<del class=\"diffchange diffchange-inline\">svg|150px</del>|thumb|Gotlandia (1.1)]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>[[Plik:<ins class=\"diffchange diffchange-inline\">Gotland Landsat2000</ins>.<ins class=\"diffchange diffchange-inline\">jpeg</ins>|thumb|Gotlandia (1.1)]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{wymowa}} {{IPA3|ɡɔˈtlãndʲja}}, {{AS3|gotl'''ã'''ndʹi ̯a}}, {{objaśnienie wymowy|ZM|NAZAL|IJ}} {{audio|Pl-Gotlandia.ogg}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{wymowa}} {{IPA3|ɡɔˈtlãndʲja}}, {{AS3|gotl'''ã'''ndʹi ̯a}}, {{objaśnienie wymowy|ZM|NAZAL|IJ}} {{audio|Pl-Gotlandia.ogg}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 34:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 34:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* bułgarski: (1.1) [[Готланд]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* bułgarski: (1.1) [[Готланд]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>* szwedzki: (1.1) [[Gotland]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* szwedzki: (1.1) [[Gotland]]<ins class=\"diffchange diffchange-inline\"> {{n}}</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>&lt;references /&gt;</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>&lt;references /&gt;</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 10,
-    "oldid": 8172156,
-    "revid": 8172164
-  },
-  {
     "title": "scandinavicus",
     "oldest": "2023-07-04T06:17:24Z",
     "edits": 1,
