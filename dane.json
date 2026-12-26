@@ -41786,25 +41786,6 @@
     "revid": 8660248
   },
   {
-    "title": "studium",
-    "oldest": "2025-09-20T16:04:11Z",
-    "edits": 1,
-    "users": [
-      "~2025-51600-1"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 29:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 29:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.3) ''[[dziadek|Dziadek]], [[jak]] [[zwykle]] [[krewki]], [[dać się|dał się]] [[unieść]] [[fala|fali]] [[elokwencja|elokwencji]] [[i]] [[szeroko]] [[komentować|komentował]] [[nikczemny|nikczemne]] [[poczynanie|poczynania]] [[cesarz]]a–[[matkobójca|matkobójcy]], [[na temat]] [[który|którego]] [[właśnie]] [[niedawno]] [[przeprowadzić|przeprowadził]] [[wnikliwy|wnikliwe]] [[studium|studia]]''&lt;ref&gt;{{źródło|autor=Małgorzata Musierowicz|tytuł=''Szósta klepka''}}&lt;/ref&gt;.</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{kolokacje}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{kolokacje}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 54:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 55:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* włoski: (1.1) [[studio]] {{m}}; (1.2) [[studio]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* włoski: (1.1) [[studio]] {{m}}; (1.2) [[studio]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>&lt;references /&gt;</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><br /></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><br /></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== studium ({{język czeski}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== studium ({{język czeski}}) ==</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "czeski",
-      "polski",
-      "łaciński"
-    ],
-    "links": 69,
-    "oldid": 8581359,
-    "revid": 8660249
-  },
-  {
     "title": "zadzwonić",
     "oldest": "2025-09-20T16:07:33Z",
     "edits": 1,
