@@ -6525,23 +6525,6 @@
     "revid": 8298514
   },
   {
-    "title": "innowierstwo",
-    "oldest": "2023-12-10T08:42:23Z",
-    "edits": 1,
-    "users": [
-      "Lesiakower"
-    ],
-    "diff": 16,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 7:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 7:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.2) {{socjol}} [[ogół]] [[innowierca|innowierców]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.2) {{socjol}} [[ogół]] [[innowierca|innowierców]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1) ''zwykle'' w {{lp}} {{odmiana-rzeczownik-polski</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Mianownik lp = innowierstwo </div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Dopełniacz lp = innowierstwa</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Celownik lp = innowierstwu</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Biernik lp = innowierstwo</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Narzędnik lp = innowierstwem</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Miejscownik lp = innowierstwu</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Wołacz lp = innowierstwo</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Mianownik lm = innowierstwa</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Dopełniacz lm = innowierstw</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Celownik lm = innowierstwom</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Biernik lm = innowierstwa</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Narzędnik lm = innowierstwami</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Miejscownik lm = innowierstwach</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Wołacz lm = innowierstwa</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 7,
-    "oldid": 7874091,
-    "revid": 8298747
-  },
-  {
     "title": "ornitomancja",
     "oldest": "2023-12-11T08:31:03Z",
     "edits": 2,
@@ -7131,25 +7114,6 @@
     "revid": 8302796
   },
   {
-    "title": "kopnięcie",
-    "oldest": "2023-12-18T01:29:28Z",
-    "edits": 3,
-    "users": [
-      "89.66.135.93",
-      "Maitake",
-      "Olafbot"
-    ],
-    "diff": 9,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== kopnięcie ({{język polski}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== kopnięcie ({{język polski}}) ==</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>[[Plik:Corner kick, Brentford v Burnley - geograph.org.uk - 3758772.jpg|thumb|kopnięcie (1.1)]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"><a class=\"mw-diff-movedpara-left\" title=\"Akapit został przeniesiony. Kliknij aby przeskoczyć do jego nowego położenia.\" href=\"#movedpara_3_1_rhs\">&#x26AB;</a></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div><a name=\"movedpara_2_0_lhs\"></a>{{wymowa}} {{IPA3|<del class=\"diffchange diffchange-inline\">kɔpʲˈɲɛ̇̃ɲʨ̑ɛ</del>}}, {{AS3|kopʹń'''ė̃'''ńće}}, {{objaśnienie wymowy|ZM|PWART|NAZAL|AS-Ę}} {{audio|Pl-kopnięcie.ogg}}</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>[[Plik:USMC-100518-M-4569K-060.jpg|thumb|kopnięcie (1.1)]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\"><a class=\"mw-diff-movedpara-right\" title=\"Akapit został przeniesiony. Kliknij aby przeskoczyć do jego poprzedniego położenia.\" href=\"#movedpara_2_0_lhs\">&#x26AB;</a></td>\n  <td class=\"diff-addedline diff-side-added\"><div><a name=\"movedpara_3_1_rhs\"></a>{{wymowa}} {{IPA3|<ins class=\"diffchange diffchange-inline\">kɔpʲˈɲɛ̇̃ɲt͡ɕɛ</ins>}}, {{AS3|kopʹń'''ė̃'''ńće}}, {{objaśnienie wymowy|ZM|PWART|NAZAL|AS-Ę}} {{audio|Pl-kopnięcie.ogg}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj nijaki''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj nijaki''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) [[cios]] [[zadać|zadany]] [[noga|nogą]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1)<ins class=\"diffchange diffchange-inline\"> [[uderzenie]],</ins> [[cios]] [[zadać|zadany]] [[noga|nogą]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.1) {{odmiana-rzeczownik-polski</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.1) {{odmiana-rzeczownik-polski</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 31:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 33:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{meronimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{meronimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{pokrewne}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{pokrewne}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{rzecz}} [[kopniak]] {{m}}, [[kopanie]] {{n}}, [[kop]] {{m}}, [[wykop]] {{m}}, [[wykopki]] {{nmos}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{czas}} [[kopać]]</div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{<del class=\"diffchange diffchange-inline\">rzecz</del>}} [[<del class=\"diffchange diffchange-inline\">kopniak</del>]] {{<del class=\"diffchange diffchange-inline\">m</del>}}, [[<del class=\"diffchange diffchange-inline\">kopanie</del>]] {{<del class=\"diffchange diffchange-inline\">n}}, [[kop]] {{m</del>}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{<ins class=\"diffchange diffchange-inline\">czas</ins>}} [[<ins class=\"diffchange diffchange-inline\">kopać</ins>]] {{<ins class=\"diffchange diffchange-inline\">ndk</ins>}}, [[<ins class=\"diffchange diffchange-inline\">kopnąć</ins>]] {{<ins class=\"diffchange diffchange-inline\">dk</ins>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{przym}} [[okopowy]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{przym}} [[okopowy<ins class=\"diffchange diffchange-inline\">]], [[kopalny</ins>]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{frazeologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{frazeologia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{etymologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{etymologia}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 46,
-    "oldid": 8097530,
-    "revid": 8459547
-  },
-  {
     "title": "proch strzelniczy",
     "oldest": "2023-12-18T08:33:14Z",
     "edits": 4,
@@ -7339,23 +7303,6 @@
     "links": 9,
     "oldid": 7495673,
     "revid": 8305269
-  },
-  {
-    "title": "żywieniówka",
-    "oldest": "2023-12-22T21:43:22Z",
-    "edits": 1,
-    "users": [
-      "Lesiakower"
-    ],
-    "diff": 16,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 8:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 8:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.4) {{pot}} [[raport]] [[żywieniowy]], [[raport]] [[żywienie|żywienia]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.4) {{pot}} [[raport]] [[żywieniowy]], [[raport]] [[żywienie|żywienia]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1-4) {{odmiana-rzeczownik-polski</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Mianownik lp = żywieniówka </div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Dopełniacz lp = żywieniówki</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Celownik lp = żywieniówce</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Biernik lp = żywieniówkę</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Narzędnik lp = żywieniówkom</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Miejscownik lp = żywieniówce</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Wołacz lp = żywieniówko</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Mianownik lm = {{potencjalnie|żywieniówki}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Dopełniacz lm = {{potencjalnie|żywieniówek}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Celownik lm = {{potencjalnie|żywieniówkom}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Biernik lm = {{potencjalnie|żywieniówki}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Narzędnik lm = {{potencjalnie|żywieniówkami}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Miejscownik lm = {{potencjalnie|żywieniówkach}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Wołacz lm = {{potencjalnie|żywieniówki}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 0,
-    "oldid": 8256537,
-    "revid": 8305590
   },
   {
     "title": "voyante",
@@ -40640,24 +40587,6 @@
     "revid": 8681592
   },
   {
-    "title": "岁",
-    "oldest": "2025-09-18T14:13:17Z",
-    "edits": 1,
-    "users": [
-      "Vorun"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 40:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 40:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (1.1) [[年]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (1.1) [[年]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: (2.1) [[年]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: (2.1) [[年]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (3.1) [[年]]•[[周岁]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (3.1) [[年]]<ins class=\"diffchange diffchange-inline\"> </ins>•<ins class=\"diffchange diffchange-inline\"> </ins>[[周岁]]<ins class=\"diffchange diffchange-inline\"> • [[年龄]] (nián líng) • [[岁数]] (suìshu)</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{antonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{antonimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{hiperonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{hiperonimy}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 47:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 47:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{meronimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{meronimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{złożenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{złożenia}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: [[岁首]] (suìshǒu)</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{pokrewne}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{pokrewne}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: {{rzecz}} [[岁星]] • [[岁出]] • [[岁入]] • [[年岁]] • [[岁朝]] • [[虚岁]] • [[足岁]] • [[实岁]] • [[岁数]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: {{rzecz}} [[岁星]] • [[岁出]] • [[岁入]] • [[年岁]] • [[岁朝]] • [[虚岁]] • [[足岁]] • [[实岁]] • [[岁数]]</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "chiński standardowy",
-      "znak chiński"
-    ],
-    "links": 18,
-    "oldid": 8521007,
-    "revid": 8659176
-  },
-  {
     "title": "udawanie",
     "oldest": "2025-09-18T14:47:36Z",
     "edits": 2,
@@ -50095,23 +50024,6 @@
     "links": 13,
     "oldid": 8077280,
     "revid": 8670074
-  },
-  {
-    "title": "bułka wyborowa",
-    "oldest": "2025-10-11T01:56:02Z",
-    "edits": 1,
-    "users": [
-      "Szturnek"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 28:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 28:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{kolokacje}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{kolokacje}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{synonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{synonimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) [[bułka francuska]], [[bułka paryska]], {{reg}} [[angielka]], {{kraków|[[weka]]}}, {{śląsk|[[francuz]]}}, {{poznań|[[kawiorka]]}}, {{reg}} [[bina]], {{reg}} [[baton]], {{reg}} [[bułka kielecka]], {{reg}} [[gryzka]], {{reg}} [[bułka wrocławska]], {{reg}} [[kawiarka]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) [[bułka francuska]], [[bułka paryska]], {{reg}} [[angielka]], {{kraków|[[weka]]}}, {{śląsk|[[francuz]]}}, {{poznań|[[kawiorka]]}}, {{reg}} [[bina]], {{reg}} [[baton]], {{reg}} [[bułka kielecka]], {{reg}} [[gryzka]], {{reg}} [[bułka wrocławska]], {{reg}} [[kawiarka<ins class=\"diffchange diffchange-inline\">]], {{reg}} [[sztangla]], {{reg}} [[sztangiel]], {{reg}} [[sztangielka]], {{reg}} [[sztangielek</ins>]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{antonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{antonimy}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{hiperonimy}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{hiperonimy}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 11,
-    "oldid": 7863939,
-    "revid": 8670078
   },
   {
     "title": "gryzka",
@@ -83311,24 +83223,6 @@
     "links": 73,
     "oldid": 8774501,
     "revid": 8775221
-  },
-  {
-    "title": "Wizygot",
-    "oldest": "2026-04-12T16:40:06Z",
-    "edits": 2,
-    "users": [
-      "~2026-22490-01",
-      "~2026-23577-07"
-    ],
-    "diff": 1,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 45:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 45:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* białoruski: (1.1) [[вестгот]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* białoruski: (1.1) [[вестгот]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* czeski: (1.1) [[Vizigót]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* czeski: (1.1) [[Vizigót]] {{m}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* farerski: (1.1) [[vesturgeyti]] {{m}}, [[vesturgoti]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* hiszpański: (1.1) [[visigodo]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* hiszpański: (1.1) [[visigodo]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* niemiecki: (1.1) [[Westgote]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* niemiecki: (1.1) [[Westgote]] {{m}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 15,
-    "oldid": 7796121,
-    "revid": 8779433
   },
   {
     "title": "ochujeć",
