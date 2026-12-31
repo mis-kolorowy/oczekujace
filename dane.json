@@ -36380,24 +36380,6 @@
     "revid": 8646758
   },
   {
-    "title": "rezerwista",
-    "oldest": "2025-09-06T16:07:51Z",
-    "edits": 2,
-    "users": [
-      "Agnese",
-      "~2025-51600-1"
-    ],
-    "diff": 3,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 23:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 23:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) ''[[zajęty|Zajęci]] [[szturmowanie]]m [[wagon]]u [[i]] [[jednocześnie]] [[chóralny|chóralną]] [[działalność|działalnością]] [[artystyczny|artystyczną]] [[rezerwista|rezerwiści]] [[nie]] [[zwrócić|zwrócili]] [[mały|najmniejszej]] [[uwaga|uwagi]] [[na]] [[stróż prawa|stróżów prawa]]''&lt;ref&gt;{{źródło|autor=Ryszard Ćwirlej|tytuł=''Błyskawiczna wypłata''}}&lt;/ref&gt;.</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{kolokacje}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{kolokacje}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 40:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 41:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* angielski: (1.1) [[reservist]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* angielski: (1.1) [[reservist]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* baskijski: (1.1) [[erreserbista]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* baskijski: (1.1) [[erreserbista]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* bułgarski: (1.1) [[резервист]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rosyjski: (1.1) [[резервист]] {{m}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rosyjski: (1.1) [[резервист]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>&lt;references /&gt;</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 16,
-    "oldid": 8530494,
-    "revid": 8773723
-  },
-  {
     "title": "odsunąć",
     "oldest": "2025-09-06T16:47:39Z",
     "edits": 4,
@@ -48005,23 +47987,6 @@
     "links": 0,
     "oldid": 8668210,
     "revid": 8668212
-  },
-  {
-    "title": "stan wyjątkowy",
-    "oldest": "2025-10-06T12:06:46Z",
-    "edits": 1,
-    "users": [
-      "OkuRin"
-    ],
-    "diff": 3,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 22:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 22:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) ''[[stan wyjątkowy|Stan wyjątkowy]] [[być|jest]] [[konsekwencja|konsekwencją]] [[zawieszenie|zawieszenia]] [[moc]]y [[porządek|porządku]] [[prawny|prawnego]]. [[(…)]] [[to|To]], [[co]] [[w]] [[normalny|normalnej]] [[sytuacja|sytuacji]] [[obowiązywanie|obowiązywania]] [[prawo|prawa]] [[pozostawać|pozostaje]] [[poza]] [[system]]em [[prawo|prawa]], [[na zewnątrz]], [[w]] [[stan wyjątkowy|stanie wyjątkowym]] [[zostawać|zostaje]] [[czasowo]] [[w]] [[jego]] [[obręb]] [[włączyć|włączone]]''&lt;ref&gt;Sławomir Oliwniak<del class=\"diffchange diffchange-inline\">,  </del>''Giorgio Agamben o prawach człowieka we współczesnym demokratycznym państwie prawa''<del class=\"diffchange diffchange-inline\"> [w:] </del>''Filozoficzne i teoretyczne zagadnienia demokratycznego państwa prawa''<del class=\"diffchange diffchange-inline\">, </del>Wydawnictwo Temida 2<del class=\"diffchange diffchange-inline\">, </del>Białystok<del class=\"diffchange diffchange-inline\"> </del>2005<del class=\"diffchange diffchange-inline\">, str. </del>108<del class=\"diffchange diffchange-inline\">.</del>&lt;/ref&gt;.</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) ''[[stan wyjątkowy|Stan wyjątkowy]] [[być|jest]] [[konsekwencja|konsekwencją]] [[zawieszenie|zawieszenia]] [[moc]]y [[porządek|porządku]] [[prawny|prawnego]]. [[(…)]] [[to|To]], [[co]] [[w]] [[normalny|normalnej]] [[sytuacja|sytuacji]] [[obowiązywanie|obowiązywania]] [[prawo|prawa]] [[pozostawać|pozostaje]] [[poza]] [[system]]em [[prawo|prawa]], [[na zewnątrz]], [[w]] [[stan wyjątkowy|stanie wyjątkowym]] [[zostawać|zostaje]] [[czasowo]] [[w]] [[jego]] [[obręb]] [[włączyć|włączone]]''&lt;ref&gt;<ins class=\"diffchange diffchange-inline\">{{źródło|autor=</ins>Sławomir Oliwniak<ins class=\"diffchange diffchange-inline\">|rozdział=</ins>''Giorgio Agamben o prawach człowieka we współczesnym demokratycznym państwie prawa''<ins class=\"diffchange diffchange-inline\">|tytuł=</ins>''Filozoficzne i teoretyczne zagadnienia demokratycznego państwa prawa''<ins class=\"diffchange diffchange-inline\">|wydawnictwo=</ins>Wydawnictwo Temida 2<ins class=\"diffchange diffchange-inline\">|miejsce=</ins>Białystok<ins class=\"diffchange diffchange-inline\">|rok=</ins>2005<ins class=\"diffchange diffchange-inline\">|strony=</ins>108<ins class=\"diffchange diffchange-inline\">}}</ins>&lt;/ref&gt;.</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) ''[[wskazywać|Wskazuje]] [[się]], [[że]] [[stan wyjątkowy]] [[to]] [[przejściowy|przejściowa]] [[sytuacja]], [[w]] [[który|której]] [[instytucja|instytucje]] [[państwowy|państwowe]] [[być|są]] [[postawić|postawione]] [[w]] [[zagrożony|zagrożonej]] [[pozycja|pozycji]], [[przez]] [[co]] [[czuć się|czują się]] [[upoważnić|upoważnione]] [[do]] [[derogacja|derogacji]], [[czyli]] [[zawieszenie|zawieszenia]] [[pewien|pewnych]] [[zasada|zasad]], [[co]] [[wiązać się|wiąże się]] [[z]] [[ograniczenie]]m [[prawo|praw]] [[i]] [[wolność|wolności]] [[człowiek]]a''&lt;ref&gt;Robert Krzysztof Tabaszewski<del class=\"diffchange diffchange-inline\">, </del>''Człowiek - jego prawa i odpowiedzialność''<del class=\"diffchange diffchange-inline\">, str. </del>65-66<del class=\"diffchange diffchange-inline\">.</del>&lt;/ref&gt;.</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1) ''[[wskazywać|Wskazuje]] [[się]], [[że]] [[stan wyjątkowy]] [[to]] [[przejściowy|przejściowa]] [[sytuacja]], [[w]] [[który|której]] [[instytucja|instytucje]] [[państwowy|państwowe]] [[być|są]] [[postawić|postawione]] [[w]] [[zagrożony|zagrożonej]] [[pozycja|pozycji]], [[przez]] [[co]] [[czuć się|czują się]] [[upoważnić|upoważnione]] [[do]] [[derogacja|derogacji]], [[czyli]] [[zawieszenie|zawieszenia]] [[pewien|pewnych]] [[zasada|zasad]], [[co]] [[wiązać się|wiąże się]] [[z]] [[ograniczenie]]m [[prawo|praw]] [[i]] [[wolność|wolności]] [[człowiek]]a''&lt;ref&gt;<ins class=\"diffchange diffchange-inline\">{{źródło|autor=</ins>Robert Krzysztof Tabaszewski<ins class=\"diffchange diffchange-inline\">|tytuł=</ins>''Człowiek - jego prawa i odpowiedzialność''<ins class=\"diffchange diffchange-inline\">|strony=</ins>65-66<ins class=\"diffchange diffchange-inline\">}}</ins>&lt;/ref&gt;.</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{składnia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{składnia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{kolokacje}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{kolokacje}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 36:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 36:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{frazeologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{frazeologia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{etymologia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{etymologia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>{{uwagi}}<del class=\"diffchange diffchange-inline\"> </del></div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* angielski: (1.1) [[state of emergency]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* angielski: (1.1) [[state of emergency]]</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 23,
-    "oldid": 8456065,
-    "revid": 8668246
   },
   {
     "title": "przezroczystość",
@@ -92244,24 +92209,6 @@
     "revid": 8822186
   },
   {
-    "title": "transgresja",
-    "oldest": "2026-06-13T14:07:39Z",
-    "edits": 2,
-    "users": [
-      "OkuRin",
-      "~2026-34798-34"
-    ],
-    "diff": 3,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 5:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 5:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj żeński''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj żeński''</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.1) [[przekroczenie]] [[granica|granic]], [[norma|norm]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.1)<ins class=\"diffchange diffchange-inline\"> {{psych}}</ins> [[przekroczenie]] [[granica|granic]], [[norma|norm]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: (1.2) [[silny|silniejszy]] [[rozwój]] [[określony|określonej]] [[cecha|cechy]] [[u]] [[mieszaniec|mieszańców]] [[niż]] [[u]] [[rodzic]]ów</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: (1.2)<ins class=\"diffchange diffchange-inline\"> {{biol}}</ins> [[silny|silniejszy]] [[rozwój]] [[określony|określonej]] [[cecha|cechy]] [[u]] [[mieszaniec|mieszańców]] [[niż]] [[u]] [[rodzic]]ów</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{odmiana}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{odmiana}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>: {{odmiana-rzeczownik-polski</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>: {{odmiana-rzeczownik-polski</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 42:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 42:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* angielski: (1.1) [[transgression]]</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* angielski: (1.1) [[transgression]]</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* niemiecki: (1.1) [[Transgression]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rosyjski: (1.1) [[трансгрессия]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rosyjski: (1.1) [[трансгрессия]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{źródła}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{źródła}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 11,
-    "oldid": 8676257,
-    "revid": 8872107
-  },
-  {
     "title": "całopanek",
     "oldest": "2026-06-13T19:40:48Z",
     "edits": 4,
@@ -92539,23 +92486,6 @@
     "links": 8,
     "oldid": 8469937,
     "revid": 8821904
-  },
-  {
-    "title": "wagonetka",
-    "oldest": "2026-06-16T14:31:41Z",
-    "edits": 2,
-    "users": [
-      "~2026-35227-14"
-    ],
-    "diff": 2,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 37:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 37:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{uwagi}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{uwagi}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{tłumaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{tłumaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>* angielski: (1.1) [[trolley]]</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* angielski: (1.1) [[<ins class=\"diffchange diffchange-inline\">minecart]], [[mine </ins>trolley]]</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* bułgarski: (1.1) [[вагонетка]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* bułgarski: (1.1) [[вагонетка]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* hiszpański: (1.1) [[vagoneta]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* hiszpański: (1.1) [[vagoneta]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-empty diff-side-deleted\"></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>* niemiecki: (1.1) [[Förderwagen]] {{m}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* rosyjski: (1.1) [[вагонетка|вагоне́тка]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* rosyjski: (1.1) [[вагонетка|вагоне́тка]] {{ż}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>* ukraiński: (1.1) [[вагонетка|вагоне́тка]] {{ż}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>* ukraiński: (1.1) [[вагонетка|вагоне́тка]] {{ż}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 3,
-    "oldid": 8646239,
-    "revid": 8821931
   },
   {
     "title": "seksista",
@@ -116250,23 +116180,6 @@
     "links": 6,
     "oldid": 8798244,
     "revid": 8909478
-  },
-  {
-    "title": "przewlekłość",
-    "oldest": "2026-11-24T20:20:55Z",
-    "edits": 1,
-    "users": [
-      "Adaki0"
-    ],
-    "diff": 4,
-    "diff_html": "<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 1:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>== przewlekłość ({{język polski}}) ==</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>== przewlekłość ({{język polski}}) ==</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{wymowa}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{wymowa}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>: {{audio|LL-Q809 (pol)-Olaf-przewlekłość.wav}}</div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>: {{audio|LL-Q809 (pol)-Olaf-przewlekłość.wav<ins class=\"diffchange diffchange-inline\">}}, {{IPA3|pʃɛˈvlɛkwɔɕt͡ɕ}}, {{AS3|pševl'''e'''ku̯ość}}, {{objaśnienie wymowy|BDŹW</ins>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{znaczenia}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{znaczenia}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>''rzeczownik, rodzaj żeński''</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>''rzeczownik, rodzaj żeński''</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 13:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 13:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>|Celownik lp = przewlekłości</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>|Celownik lp = przewlekłości</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>|Celownik lm = przewlekłościom</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>|Celownik lm = przewlekłościom</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>|Biernik lp = <del class=\"diffchange diffchange-inline\">przewlekłości</del></div></td>\n  <td class=\"diff-marker\" data-marker=\"+\"></td>\n  <td class=\"diff-addedline diff-side-added\"><div>|Biernik lp = <ins class=\"diffchange diffchange-inline\">przewlekłość</ins></div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>|Biernik lm = przewlekłości</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>|Biernik lm = przewlekłości</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>|Narzędnik lp = przewlekłością</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>|Narzędnik lp = przewlekłością</div></td>\n</tr>\n<tr>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 21:</td>\n  <td colspan=\"2\" class=\"diff-lineno\">Linia 21:</td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>|Wołacz lp = przewlekłości</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>|Wołacz lp = przewlekłości</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>|Wołacz lm = przewlekłości</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>|Wołacz lm = przewlekłości</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>|Forma depr = </div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\" data-marker=\"−\"></td>\n  <td class=\"diff-deletedline diff-side-deleted\"><div>|Forma ndepr = </div></td>\n  <td colspan=\"2\" class=\"diff-empty diff-side-added\"></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>}}</div></td>\n</tr>\n<tr>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-deleted\"><div>{{przykłady}}</div></td>\n  <td class=\"diff-marker\"></td>\n  <td class=\"diff-context diff-side-added\"><div>{{przykłady}}</div></td>\n</tr>\n",
-    "is_trans": false,
-    "cats": [
-      "polski"
-    ],
-    "links": 11,
-    "oldid": 8828317,
-    "revid": 8909483
   },
   {
     "title": "przewłoka",
